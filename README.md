@@ -55,8 +55,8 @@ The GPU inference (producer) and audio playback (consumer) run concurrently. A `
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/realtime-xtts-agent.git
-cd realtime-xtts-agent
+git clone https://github.com/Siddiq-Sheikh/XTTS-Test.git
+cd XTTS-Test
 ```
 
 **2. Install dependencies**
